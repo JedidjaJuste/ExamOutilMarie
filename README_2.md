@@ -121,10 +121,10 @@ déclenche à chaque push sur `main` (ou manuellement via _workflow_dispatch_).
 Il enchaîne `npm ci` → `npm test` → `npm run build`, puis publie `dist/` sur
 GitHub Pages. **Un test qui échoue bloque le déploiement.**
 
-Le site est servi sur `https://<utilisateur>.github.io/outil_marie/`. Si un
-domaine personnalisé (CNAME) est ajouté plus tard, il faut remettre
-`base: "/"` dans [vite.config.js](vite.config.js), sinon tous les assets
-tombent en 404.
+Sur ce dépôt, le site publié est servi sur
+`https://jedidjajuste.github.io/ExamOutilMarie/`. Le workflow GitHub Pages
+définit cette base au moment du build; en développement local, l'application
+continue d'utiliser `/outil_marie/`.
 
 ⚠️ Ce dossier de travail **n'est pas un dépôt git** (pas de `.git`). Le
 workflow ne s'y déclenchera pas tel quel : il faut travailler dans le clone git

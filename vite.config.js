@@ -1,12 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// `base` matches where GitHub Pages actually serves the site: the default
-// https://<user>.github.io/outil_marie/ URL, which puts the app under the /outil_marie/
-// subpath rather than the domain root. If a custom domain is set up later (CNAME), this must
-// go back to "/".
+// Local development keeps the exam's /outil_marie/ path. The Pages workflow
+// overrides this with the repository path, /ExamOutilMarie/.
+const base = process.env.VITE_BASE_PATH || "/outil_marie/";
+
 export default defineConfig({
-  base: "/outil_marie/",
+  base,
   plugins: [react()],
   build: {
     rollupOptions: {
