@@ -50,9 +50,8 @@ Points à savoir :
 npm run dev
 ```
 
-⚠️ **L'app n'est pas à la racine du serveur.** Le fichier
-[vite.config.js](vite.config.js) fixe `base: "/outil_marie/"` pour coller à
-l'URL de GitHub Pages. Il faut donc ouvrir :
+⚠️ **En développement, l'app est sous le chemin `/outil_marie/`.** Le fichier
+[vite.config.js](vite.config.js) fixe ce chemin par défaut. Il faut donc ouvrir :
 
 ```
 http://localhost:5173/outil_marie/
@@ -115,20 +114,21 @@ manipulations manuelles à faire dans l'app avant de fusionner.
 
 ## 6. Déploiement
 
-Le déploiement est automatique :
-[.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml) se
-déclenche à chaque push sur `main` (ou manuellement via _workflow_dispatch_).
-Il enchaîne `npm ci` → `npm test` → `npm run build`, puis publie `dist/` sur
-GitHub Pages. **Un test qui échoue bloque le déploiement.**
+### Publier sur Firebase Hosting
 
-Sur ce dépôt, le site publié est servi sur
-`https://jedidjajuste.github.io/ExamOutilMarie/`. Le workflow GitHub Pages
-définit cette base au moment du build; en développement local, l'application
-continue d'utiliser `/outil_marie/`.
+Après avoir installé les dépendances et connecté Firebase CLI :
 
-⚠️ Ce dossier de travail **n'est pas un dépôt git** (pas de `.git`). Le
-workflow ne s'y déclenchera pas tel quel : il faut travailler dans le clone git
-du projet pour que le déploiement parte.
+```bash
+npm run build:firebase
+npx firebase-tools deploy --only hosting --project examoutilmarie
+```
+
+La configuration Firebase publie le dossier `dist/`. Le build Firebase utilise
+la racine du domaine pour ses assets; le développement local continue d'utiliser
+`/outil_marie/`.
+
+Le code source est remis dans le dépôt GitHub; le site de production est publié
+sur Firebase Hosting avec la commande ci-dessus.
 
 ## 7. Dépannage
 
