@@ -1,0 +1,12 @@
+template.xlsx
+exemple_validation.xls
+node_modules/
+.npm-cache/
+dist/
+.vite/
+coverage/
+/CONTRAT.xlsx
+
+firebase-debug.log
+
+.claude/

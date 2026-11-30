@@ -1,0 +1,25 @@
+Suivi des billets — examen Outil Marie
+
+Complétés dans le code :
+[x] #22 Initialisation Firebase et configuration Web du projet examoutilmarie.
+[x] #23 Service Auth Firebase.
+[x] #24 Création de compte par courriel et mot de passe.
+[x] #25 Connexion et déconnexion.
+[x] #26 Initialisation Firestore.
+[x] #27 Lecture des activités Firestore.
+[x] #28 Écriture et synchronisation des activités.
+[x] #29 Filtrage des activités par owner_uid.
+[x] #30 Règles Firestore limitées au propriétaire.
+[x] #31 Téléversement Supabase, URL signée, bucket et politiques SQL.
+[x] #31 Fonction Firebase pour attribuer le claim Supabase aux nouvelles inscriptions.
+
+À terminer manuellement dans les consoles et à documenter par captures :
+[x] #23 Activer Adresse e-mail/Mot de passe et créer un utilisateur de test (déclaré fait; capture ajoutée).
+[x] #26 Créer la base Firestore (déclaré fait; non vérifié ici).
+[x] #27-29 Activité créée dans l'application et confirmée dans Firestore (captures ajoutées le 30 nov. 2026).
+[x] #30 Publier firestore.rules (déclaré fait; capture ajoutée le 30 nov. 2026).
+[x] #31 Lier Firebase dans Supabase Third-Party Auth et exécuter supabase-storage.sql (déclaré fait; non vérifié ici).
+[x] #31 Téléversement de la photo confirmé dans le bucket privé et affichage confirmé dans l'application (captures ajoutées le 30 nov. 2026).
+[ ] #31 Optionnel pour les nouveaux comptes : déployer la fonction qui attribue automatiquement le claim Supabase à l'inscription. Le déploiement demande le forfait Firebase Blaze.
+
+Captures remises dans `screenshots/` : utilisateur Firebase, règles Firestore, activité dans l'application et dans Firestore, photo de profil dans l'application et fichier dans le bucket Supabase.
