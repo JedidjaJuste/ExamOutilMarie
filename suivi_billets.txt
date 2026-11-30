@@ -23,3 +23,6 @@ Complétés dans le code :
 [ ] #31 Optionnel pour les nouveaux comptes : déployer la fonction qui attribue automatiquement le claim Supabase à l'inscription. Le déploiement demande le forfait Firebase Blaze.
 
 Captures remises dans `screenshots/` : utilisateur Firebase, règles Firestore, activité dans l'application et dans Firestore, photo de profil dans l'application et fichier dans le bucket Supabase.
+
+Déploiement du site pour consultation :
+[x] Site publié sur Firebase Hosting le 30 nov. 2026 : https://examoutilmarie.web.app

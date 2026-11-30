@@ -10,3 +10,4 @@ coverage/
 firebase-debug.log
 
 .claude/
+.firebase/
